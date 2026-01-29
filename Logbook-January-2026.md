@@ -31,8 +31,20 @@ Issue: [#4][i4]
   - New generic `timestampTracer` function works with any event type
   - Simplified API that composes naturally with `throttleByFrequency`
 
+### Hackage readiness tracking (PV)
+
+- Opened issues to track Hackage-level quality requirements:
+  - [#6][i6] - `cabal check` must pass
+  - [#7][i7] - Complete Haddock documentation
+  - [#8][i8] - Complete package metadata
+  - [#9][i9] - Version bounds on all dependencies
+
 [1]: https://github.com/paolino/contra-tracer-contrib/pull/1
 [3]: https://github.com/paolino/contra-tracer-contrib/pull/3
 [5]: https://github.com/paolino/contra-tracer-contrib/pull/5
 [i2]: https://github.com/paolino/contra-tracer-contrib/issues/2
 [i4]: https://github.com/paolino/contra-tracer-contrib/issues/4
+[i6]: https://github.com/paolino/contra-tracer-contrib/issues/6
+[i7]: https://github.com/paolino/contra-tracer-contrib/issues/7
+[i8]: https://github.com/paolino/contra-tracer-contrib/issues/8
+[i9]: https://github.com/paolino/contra-tracer-contrib/issues/9
