@@ -1,7 +1,3 @@
-# contra-tracer-contrib
+Welcome to the contra-tracer-contrib wiki!
 
-Utility modules for [contra-tracer](https://hackage.haskell.org/package/contra-tracer).
-
-## Pages
-
-- [Logbook](Logbook) - Development log and session notes
+You might want to start with the [Logbook](Logbook-January-2026) which is the project's journal where developers take notes of their progress, insights, setbacks, joys, tears...
