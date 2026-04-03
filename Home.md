@@ -1,3 +1,5 @@
-Welcome to the contra-tracer-contrib wiki!
+# contra-tracer-contrib wiki
 
-You might want to start with the [Logbook](Logbook-January-2026) which is the project's journal where developers take notes of their progress, insights, setbacks, joys, tears...
+- [Logbook April 2026](Logbook-April-2026)
+- [Logbook March 2026](Logbook-March-2026)
+- [Logbook January 2026](Logbook-January-2026)
